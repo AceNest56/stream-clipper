@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stream Clipper Pipeline</title>
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<header><img src="logo.png" alt="Stream Clipper Pipeline logo"><h1>Stream Clipper Pipeline</h1></header>
+<div class="card">
+<p><strong>Stream Clipper Pipeline</strong> is a personal, self-hosted tool that turns highlights from live game
+streams into short vertical (9:16) clips and posts them to the operator's own YouTube and TikTok accounts.</p>
+<h2>How it works</h2>
+<ol>
+<li>It finds popular live streams through the public Twitch API and records a few minutes of one.</li>
+<li>The audio is transcribed locally on the operator's computer.</li>
+<li>An AI assistant picks a 15–55 second highlight; the clip is rendered as a 1080×1920 video.</li>
+<li>The clip is posted to the operator's own accounts, crediting and linking the original streamer.</li>
+</ol>
+<h2>TikTok integration</h2>
+<p>The operator signs in with TikTok once (Login Kit, <code>user.info.basic</code>) so the tool can confirm which
+account is connected. Clips are then published to that account with the Content Posting API
+(<code>video.upload</code>, <code>video.publish</code>). Posts default to private visibility until the operator
+chooses otherwise.</p>
+<p class="muted">This is not a public service: there are no user sign-ups and it only ever acts on the operator's own accounts.</p>
+</div>
+<nav><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a class="repo" href="#">Contact</a></nav>
+</main>
+<script src="site.js"></script>
+</body></html>
